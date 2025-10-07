@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DPM225490_NguyenThiHuynhTran_Refactory16_Introduce_After", "DPM225490_NguyenThiHuynhTran_Refactory16_Introduce_After.csproj", "{8267CF14-89B4-49E5-80FE-8F6FA6B83DBC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DPM225490_NguyenThiHuynhTran_Refactory16_Introduce_Before", "..\DPM225490_NguyenThiHuynhTran_Refactory16_Introduce_Before\DPM225490_NguyenThiHuynhTran_Refactory16_Introduce_Before.csproj", "{03951BE5-4606-4718-8A3F-CEF5DB251267}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8267CF14-89B4-49E5-80FE-8F6FA6B83DBC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8267CF14-89B4-49E5-80FE-8F6FA6B83DBC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8267CF14-89B4-49E5-80FE-8F6FA6B83DBC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8267CF14-89B4-49E5-80FE-8F6FA6B83DBC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03951BE5-4606-4718-8A3F-CEF5DB251267}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03951BE5-4606-4718-8A3F-CEF5DB251267}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03951BE5-4606-4718-8A3F-CEF5DB251267}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03951BE5-4606-4718-8A3F-CEF5DB251267}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB877019-7148-4FDF-9CE8-9E386CEA53AC}
+	EndGlobalSection
+EndGlobal

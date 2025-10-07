@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DPM225490_NguyenThiHuynhTran_Refactory11_MoveField_Before", "DPM225490_NguyenThiHuynhTran_Refactory11_MoveField_Before.csproj", "{D3ECC8F1-8AE9-43AB-899A-9145F24A79F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DPM225490_NguyenThiHuynhTran_Refactory11_MoveField_After", "..\DPM225490_NguyenThiHuynhTran_Refactory11_MoveField_After\DPM225490_NguyenThiHuynhTran_Refactory11_MoveField_After.csproj", "{DAB65185-F9F3-4E19-9505-879BB0ADC43F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3ECC8F1-8AE9-43AB-899A-9145F24A79F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3ECC8F1-8AE9-43AB-899A-9145F24A79F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3ECC8F1-8AE9-43AB-899A-9145F24A79F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3ECC8F1-8AE9-43AB-899A-9145F24A79F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DAB65185-F9F3-4E19-9505-879BB0ADC43F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAB65185-F9F3-4E19-9505-879BB0ADC43F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAB65185-F9F3-4E19-9505-879BB0ADC43F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAB65185-F9F3-4E19-9505-879BB0ADC43F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14EE116E-BD55-41F7-8967-F7B7965EA2D0}
+	EndGlobalSection
+EndGlobal
